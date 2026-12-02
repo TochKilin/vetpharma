@@ -55,31 +55,31 @@ public class User {
     private String updatedBy;
 
     @PrePersist
-    public void onCreate(){
+    public void onCreate() {
         this.createdAt = OffsetDateTime.now();
         this.CreatedBy = "admin";
         if (this.status == null) this.status = true;
     }
 
-    @PrePersist
-    public void onUpdate(){
+    @PreUpdate
+    public void onUpdate() {
         this.updatedAt = OffsetDateTime.now();
         this.updatedBy = "data";
     }
 
-    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
+    @OneToOne(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
     @ToString.Exclude
     @EqualsAndHashCode.Exclude
     private UserProfile profile;
 
-    public void setProfile(UserProfile profile){
-        if (profile == null){
-            if (this.profile != null){
+    public void setProfile(UserProfile profile) {
+        if (profile == null) {
+            if (this.profile != null) {
                 this.profile.setUser(null);
-            }else {
-                profile.setUser(this);
             }
-            this.profile = profile;
+        } else {
+            profile.setUser(this);
         }
+        this.profile = profile;
     }
 }

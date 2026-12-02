@@ -3,7 +3,7 @@ package com.vetpharma.demo.DTO;
 import jakarta.validation.constraints.NotBlank;
 import lombok.Data;
 
-import java.time.LocalDateTime;
+import java.time.LocalDate;
 
 @Data
 public class RequestUserProfile {
@@ -15,7 +15,7 @@ public class RequestUserProfile {
 
     private String phone;
     private String address;
-    private LocalDateTime dateBirth;
+    private LocalDate dateOfBirth;
     private String gender;
     private String avatarUrl;
 }

@@ -1,7 +1,11 @@
 package com.vetpharma.demo.DTO;
 
 import jakarta.validation.Valid;
-import jakarta.validation.constraints.*;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotEmpty;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
 import lombok.Data;
 
 import java.util.Set;
@@ -22,11 +26,9 @@ public class RequestUser {
     private Boolean status;
 
     @NotEmpty(message = "At least one role is required")
-    private Set<Long> roledIds;
+    private Set<Long> roleIds;
 
-    @NotNull(message = "Profle is required")
+    @NotNull(message = "Profile is required")
     @Valid
     private RequestUserProfile profile;
-
 }
-
