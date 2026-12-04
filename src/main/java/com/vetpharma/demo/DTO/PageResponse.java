@@ -1,7 +1,10 @@
 package com.vetpharma.demo.DTO;
 
+import jakarta.validation.constraints.NotEmpty;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 import org.springframework.data.domain.Page;
 
 import java.util.List;
@@ -29,5 +32,19 @@ public class PageResponse<T> {
                 .last(page.isLast())
                 .build();
 
+    }
+
+    @Data
+    @AllArgsConstructor
+    @NoArgsConstructor
+    @Builder
+    public static class RequestCategory {
+        private Long id;
+        @NotEmpty(message = "Name is required")
+        private String name;
+        @NotEmpty(message = "Cose is required")
+        private String code;
+        private String description;
+        private Boolean status;
     }
 }

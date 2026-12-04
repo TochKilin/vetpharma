@@ -32,7 +32,7 @@ public class User {
     @Column(nullable = false)
     private Boolean status;
 
-    // relationships Many-to-Many ជាមួយ Role
+    // relationships Many-to-Many with Role
     @ManyToMany(fetch = FetchType.LAZY)
     @JoinTable(
             name = "user_roles",
