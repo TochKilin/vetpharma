@@ -9,6 +9,8 @@ import java.time.OffsetDateTime;
 
 @Data
 @Builder
+
+// ResponseStockBatch
 public class ResponseStockBatch {
     private Long id;
     private Long variantId;

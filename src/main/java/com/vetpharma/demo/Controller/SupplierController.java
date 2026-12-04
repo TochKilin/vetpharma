@@ -17,14 +17,17 @@ import org.springframework.web.bind.annotation.*;
 @RequiredArgsConstructor
 public class SupplierController {
 
+    // Create supplies
     private final SupplierService supplierService;
 
+    // Create Supplies
     @PostMapping
     public ResponseEntity<ApiResponse<ResponseSupplier>> create(@Valid @RequestBody RequestSupplier dto) {
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(ApiResponse.create(supplierService.create(dto), "Supplier created successfully"));
     }
 
+    // Filter supplier
     @GetMapping
     public ResponseEntity<ApiResponse<PageResponse<ResponseSupplier>>> filter(
             @RequestParam(required = false) String name,
@@ -37,16 +40,19 @@ public class SupplierController {
                 supplierService.filter(name, sortBy, sortDir, pageNumber, pageSize), "Suppliers retrieved successfully"));
     }
 
+    // Get by id
     @GetMapping("/{id}")
     public ResponseEntity<ApiResponse<ResponseSupplier>> getById(@PathVariable Long id) {
         return ResponseEntity.ok(ApiResponse.success(supplierService.getById(id), "Supplier retrieved successfully"));
     }
 
+    // Udpate
     @PutMapping("/{id}")
     public ResponseEntity<ApiResponse<ResponseSupplier>> update(@PathVariable Long id, @Valid @RequestBody RequestSupplier dto) {
         return ResponseEntity.ok(ApiResponse.success(supplierService.update(id, dto), "Supplier updated successfully"));
     }
 
+    // Delete
     @DeleteMapping("/{id}")
     public ResponseEntity<ApiResponse<Void>> delete(@PathVariable Long id) {
         supplierService.delete(id);

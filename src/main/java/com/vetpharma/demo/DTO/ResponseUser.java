@@ -8,6 +8,8 @@ import java.util.Set;
 
 @Data
 @Builder
+
+// ResponseUser
 public class ResponseUser {
     private Long id;
     private String username;

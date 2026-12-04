@@ -16,6 +16,8 @@ import java.math.BigDecimal;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// PurchaseOrderItem
 public class PurchaseOrderItem {
 
     @Id

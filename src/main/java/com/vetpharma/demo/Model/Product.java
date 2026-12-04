@@ -13,6 +13,8 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// Product
 public class Product {
 
     @Id

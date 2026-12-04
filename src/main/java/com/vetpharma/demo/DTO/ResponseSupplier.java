@@ -7,6 +7,8 @@ import java.time.OffsetDateTime;
 
 @Data
 @Builder
+
+// ResponseSupplier
 public class ResponseSupplier {
     private Long id;
     private String name;

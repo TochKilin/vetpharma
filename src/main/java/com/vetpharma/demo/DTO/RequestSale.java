@@ -12,6 +12,8 @@ import java.math.BigDecimal;
 import java.util.List;
 
 @Data
+
+// RequestSale
 public class RequestSale {
 
     private String customerName;

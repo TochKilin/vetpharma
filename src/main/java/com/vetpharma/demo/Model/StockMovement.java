@@ -17,6 +17,8 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// StockMovement
 public class StockMovement {
 
     @Id

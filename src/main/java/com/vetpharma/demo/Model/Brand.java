@@ -14,6 +14,7 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+// Brand
 public class Brand {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

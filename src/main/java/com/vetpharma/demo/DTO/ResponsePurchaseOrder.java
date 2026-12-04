@@ -11,6 +11,8 @@ import java.util.List;
 
 @Data
 @Builder
+
+// ResponsePurchaseOrder
 public class ResponsePurchaseOrder {
     private Long id;
     private String poNumber;

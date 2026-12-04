@@ -14,6 +14,8 @@ import java.util.stream.Collectors;
 
 @Component
 @RequiredArgsConstructor
+
+// RoleMapper
 public class RoleMapper {
     private final PermissionMapper permissionMapper;
 

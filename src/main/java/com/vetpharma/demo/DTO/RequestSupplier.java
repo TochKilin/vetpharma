@@ -4,6 +4,8 @@ import jakarta.validation.constraints.NotBlank;
 import lombok.Data;
 
 @Data
+
+// RequestSupplier
 public class RequestSupplier {
     @NotBlank(message = "Supplier name is required")
     private String name;

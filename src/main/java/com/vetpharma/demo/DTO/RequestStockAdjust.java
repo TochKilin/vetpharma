@@ -6,6 +6,8 @@ import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 
 @Data
+
+// RequestStockAdjust
 public class RequestStockAdjust {
 
     @NotNull(message = "New quantity is required")

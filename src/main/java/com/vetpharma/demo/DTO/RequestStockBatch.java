@@ -10,6 +10,8 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 
 @Data
+
+// RequestStockBatch
 public class RequestStockBatch {
 
     @NotNull(message = "Variant ID is required")

@@ -5,6 +5,7 @@ import com.vetpharma.demo.Model.StockMovement;
 import org.springframework.stereotype.Component;
 
 @Component
+// StockMovementMapper
 public class StockMovementMapper {
 
     public ResponseStockMovement toResponse(StockMovement m) {

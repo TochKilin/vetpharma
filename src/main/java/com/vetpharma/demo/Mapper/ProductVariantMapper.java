@@ -9,6 +9,7 @@ import com.vetpharma.demo.Model.ProductVariant;
 import org.springframework.stereotype.Component;
 
 @Component
+// ProductVariantMapper
 public class ProductVariantMapper {
 
     public static String label(ProductVariant v) {

@@ -9,6 +9,8 @@ import lombok.Data;
 import java.util.Set;
 
 @Data
+
+// RequestUpdateUser
 public class RequestUpdateUser {
     @NotBlank(message = "Username is required")
     private String username;

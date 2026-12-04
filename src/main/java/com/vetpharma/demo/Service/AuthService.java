@@ -47,7 +47,7 @@ public class AuthService {
     }
 
     public ResponseLogin login(RequestLogin request) {
-        // បោះ BadCredentialsException បើ username ឬ password ខុស
+        // fails BadCredentialsException if username or password false
         Authentication authentication = authenticationManager.authenticate(
                 new UsernamePasswordAuthenticationToken(request.getUsername(), request.getPassword()));
 

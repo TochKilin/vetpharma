@@ -41,7 +41,7 @@ public class JwtService {
         return buildToken(userDetails.getUsername(), TYPE_REFRESH, refreshExpirationMs);
     }
 
-    // នៅទុកបណ្តោះអាសន្ន ដើម្បីកុំឱ្យ AuthService ខូច រហូតដល់ជំហាន 3
+    // AuthService 3
     public String generateToken(UserDetails userDetails) {
         return generateAccessToken(userDetails);
     }
@@ -50,12 +50,12 @@ public class JwtService {
         return parseClaims(token).getSubject();
     }
 
-    // ប្រើក្នុង JwtAuthFilter: ទទួលតែ access token
+    // JwtAuthFilter get access token
     public boolean isTokenValid(String token, UserDetails userDetails) {
         return isValid(token, userDetails, TYPE_ACCESS);
     }
 
-    // ប្រើពេល refresh: ទទួលតែ refresh token
+    // use time refresh token
     public boolean isRefreshTokenValid(String token, UserDetails userDetails) {
         return isValid(token, userDetails, TYPE_REFRESH);
     }
@@ -87,7 +87,7 @@ public class JwtService {
                 && claims.getExpiration().after(new Date());
     }
 
-    // បោះ JwtException បើ token ខុស ឬផុតកំណត់
+    // JwtException if token
     private Claims parseClaims(String token) {
         return Jwts.parser()
                 .verifyWith(key)

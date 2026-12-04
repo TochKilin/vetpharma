@@ -8,6 +8,8 @@ import lombok.Data;
 @Data
 @AllArgsConstructor
 @Builder
+
+// Request category
 public class RequestCategory {
     private Long id;
     @NotEmpty(message = "Name is required")

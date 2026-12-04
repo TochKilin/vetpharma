@@ -62,7 +62,7 @@ public class RoleService {
     }
 
 
-    // រកមើល Permission ទាំងអស់តាម id បើមានមួយមិនឃើញ 404
+    // Find permission
     private Set<Permission> findPermissions(Set<Long> permissionIds) {
         if (permissionIds == null || permissionIds.isEmpty()) {
             return new HashSet<>();

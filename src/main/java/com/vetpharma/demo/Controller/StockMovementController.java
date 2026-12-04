@@ -22,6 +22,7 @@ public class StockMovementController {
 
     private final StockMovementService movementService;
 
+    // Filter stock
     @GetMapping
     public ResponseEntity<ApiResponse<PageResponse<ResponseStockMovement>>> filter(
             @RequestParam(required = false) Long variantId,

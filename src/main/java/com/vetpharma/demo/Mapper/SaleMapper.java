@@ -7,6 +7,7 @@ import com.vetpharma.demo.Model.SaleItem;
 import org.springframework.stereotype.Component;
 
 @Component
+// SaleMapper
 public class SaleMapper {
 
     public ResponseSaleItem toResponse(SaleItem i) {

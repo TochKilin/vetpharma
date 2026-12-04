@@ -14,6 +14,8 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// Supplier
 public class Supplier {
 
     @Id

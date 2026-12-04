@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
 
 @Component
+// StockBatchMapper
 public class StockBatchMapper {
 
     public ResponseStockBatch toResponse(StockBatch b) {

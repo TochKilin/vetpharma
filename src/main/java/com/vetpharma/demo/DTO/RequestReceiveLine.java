@@ -8,6 +8,8 @@ import lombok.Data;
 import java.time.LocalDate;
 
 @Data
+
+// RequestReceiveLine
 public class RequestReceiveLine {
 
     @NotNull(message = "Item ID is required")

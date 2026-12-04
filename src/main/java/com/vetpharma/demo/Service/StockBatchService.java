@@ -40,7 +40,7 @@ public class StockBatchService {
     private final StockMovementService movementService;
     private final StockBatchMapper batchMapper;
 
-    // ទទួលស្តុកដោយផ្ទាល់ (មិនឆ្លងកាត់ PurchaseOrder) ឧ. ស្តុកដើមគ្រា
+    // ទទួលស្តុកដោយផ្ទាល់
     @Transactional
     public ResponseStockBatch create(RequestStockBatch request) {
         ProductVariant variant = variantRepository.findById(request.getVariantId())
@@ -85,7 +85,7 @@ public class StockBatchService {
         return batchMapper.toResponse(find(id));
     }
 
-    // expiringWithinDays: ឧ. 90 => Batch ដែលផុតកំណត់ក្នុង 90 ថ្ងៃខាងមុខ (រួមទាំងដែលផុតរួច)
+    // expiringWithinDays
     @Transactional(readOnly = true)
     public PageResponse<ResponseStockBatch> filter(
             Long variantId, Long supplierId, Boolean inStockOnly, Integer expiringWithinDays,
@@ -105,7 +105,7 @@ public class StockBatchService {
         return PageResponse.mapFrom(page, batchMapper::toResponse);
     }
 
-    // កែចំនួនស្តុកតាមការរាប់ជាក់ស្តែង
+    // Update stock
     @Transactional
     public ResponseStockBatch adjust(Long id, RequestStockAdjust request) {
         StockBatch batch = find(id);
@@ -120,7 +120,7 @@ public class StockBatchService {
         return batchMapper.toResponse(saved);
     }
 
-    // ដកស្តុកចោលពេល Batch ផុតកំណត់
+    // Batch expire
     @Transactional
     public ResponseStockBatch expire(Long id) {
         StockBatch batch = find(id);

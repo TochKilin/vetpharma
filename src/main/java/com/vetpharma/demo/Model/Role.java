@@ -13,6 +13,8 @@ import java.util.Set;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// Role
 public class Role {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

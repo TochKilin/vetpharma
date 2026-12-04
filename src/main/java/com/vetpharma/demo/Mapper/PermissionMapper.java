@@ -6,6 +6,7 @@ import com.vetpharma.demo.Model.Permission;
 import org.springframework.stereotype.Component;
 
 @Component
+// PermissionMapper
 public class PermissionMapper {
     public Permission toEntity(RequestPermission request){
         if (request == null) return null;

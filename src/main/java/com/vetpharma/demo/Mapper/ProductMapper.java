@@ -10,6 +10,7 @@ import org.springframework.stereotype.Component;
 
 @Component
 @RequiredArgsConstructor
+// ProductMapper
 public class ProductMapper {
 
     private final CategoryMapper categoryMapper;

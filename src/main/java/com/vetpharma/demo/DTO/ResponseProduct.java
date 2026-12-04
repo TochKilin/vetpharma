@@ -8,6 +8,8 @@ import java.time.OffsetDateTime;
 
 @Data
 @Builder
+
+// ResponseProduct
 public class ResponseProduct {
     private Long id;
     private Integer displayNo;

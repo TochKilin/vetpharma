@@ -7,6 +7,8 @@ import java.time.LocalDateTime;
 
 @Data
 @Builder
+
+// ResponseUserProfile
 public class ResponseUserProfile {
     private Long id;
     private String firstName;

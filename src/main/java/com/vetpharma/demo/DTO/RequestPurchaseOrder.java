@@ -9,6 +9,8 @@ import java.time.LocalDate;
 import java.util.List;
 
 @Data
+
+// Request purchast
 public class RequestPurchaseOrder {
 
     @NotNull(message = "Supplier ID is required")

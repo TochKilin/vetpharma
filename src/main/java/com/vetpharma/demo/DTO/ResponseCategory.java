@@ -11,6 +11,8 @@ import java.time.OffsetDateTime;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
+
+// ResponseCategory
 public class ResponseCategory {
     private Long id;
     private String name;

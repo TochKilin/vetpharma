@@ -11,6 +11,8 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
+
+// ResponseBrand
 public class ResponseBrand {
     private Long id;
     private String name;

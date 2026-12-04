@@ -9,6 +9,8 @@ import lombok.Data;
 import java.util.Objects;
 
 @Data
+
+// RequestRegister
 public class RequestRegister {
     @NotBlank(message = "Username is required")
     private String username;

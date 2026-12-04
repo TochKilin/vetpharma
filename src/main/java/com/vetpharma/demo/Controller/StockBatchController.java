@@ -20,14 +20,14 @@ public class StockBatchController {
 
     private final StockBatchService batchService;
 
-    // ទទួលស្តុកដោយផ្ទាល់
+    // Create stock
     @PostMapping
     public ResponseEntity<ApiResponse<ResponseStockBatch>> create(@Valid @RequestBody RequestStockBatch request) {
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(ApiResponse.create(batchService.create(request), "Stock batch created successfully"));
     }
 
-    // expiringWithinDays=90 => Batch ជិតផុតកំណត់ក្នុង 90 ថ្ងៃ
+    // Filtor
     @GetMapping
     public ResponseEntity<ApiResponse<PageResponse<ResponseStockBatch>>> filter(
             @RequestParam(required = false) Long variantId,
@@ -44,12 +44,13 @@ public class StockBatchController {
                 "Stock batches retrieved successfully"));
     }
 
+    // Get by id
     @GetMapping("/{id}")
     public ResponseEntity<ApiResponse<ResponseStockBatch>> getById(@PathVariable Long id) {
         return ResponseEntity.ok(ApiResponse.success(batchService.getById(id), "Stock batch retrieved successfully"));
     }
 
-    // កែចំនួនស្តុកតាមការរាប់ជាក់ស្តែង
+    // Edit stock
     @PutMapping("/{id}/adjust")
     public ResponseEntity<ApiResponse<ResponseStockBatch>> adjust(
             @PathVariable Long id,
@@ -58,7 +59,7 @@ public class StockBatchController {
         return ResponseEntity.ok(ApiResponse.success(batchService.adjust(id, request), "Stock adjusted successfully"));
     }
 
-    // ដកស្តុកចោលពេលផុតកំណត់
+    // Expire
     @PostMapping("/{id}/expire")
     public ResponseEntity<ApiResponse<ResponseStockBatch>> expire(@PathVariable Long id) {
         return ResponseEntity.ok(ApiResponse.success(batchService.expire(id), "Expired stock removed successfully"));

@@ -102,7 +102,7 @@ public class PurchaseOrderService {
         return PageResponse.mapFrom(page, purchaseOrderMapper::toResponse);
     }
 
-    // DRAFT -> ORDERED
+    // DRAFT to ORDERED
     @Transactional
     public ResponsePurchaseOrder markOrdered(Long id) {
         PurchaseOrder po = find(id);
@@ -113,7 +113,7 @@ public class PurchaseOrderService {
         return purchaseOrderMapper.toResponse(purchaseOrderRepository.save(po));
     }
 
-    // DRAFT | ORDERED -> CANCELLED
+    // DRAFT | ORDERED to CANCELLED
     @Transactional
     public ResponsePurchaseOrder cancel(Long id) {
         PurchaseOrder po = find(id);
@@ -124,7 +124,7 @@ public class PurchaseOrderService {
         return purchaseOrderMapper.toResponse(purchaseOrderRepository.save(po));
     }
 
-    // ទទួលទំនិញ => បង្កើត StockBatch + StockMovement(IN) ហើយ status = RECEIVED
+    // Receive
     @Transactional
     public ResponsePurchaseOrder receive(Long id, RequestReceivePurchaseOrder request) {
         PurchaseOrder po = find(id);
@@ -132,7 +132,7 @@ public class PurchaseOrderService {
             throw new BusinessException("Purchase order is already " + po.getStatus());
         }
 
-        // ត្រូវទទួលគ្រប់មុខទំនិញក្នុង PO ម្តងគត់
+        // Get product PO 1 only
         Set<Long> itemIds = new HashSet<>();
         po.getItems().forEach(i -> itemIds.add(i.getId()));
         Set<Long> lineIds = new HashSet<>();

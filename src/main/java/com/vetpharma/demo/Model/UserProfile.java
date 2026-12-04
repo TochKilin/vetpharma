@@ -12,6 +12,8 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// UserProfile
 public class UserProfile {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

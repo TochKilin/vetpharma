@@ -8,6 +8,8 @@ import lombok.Data;
 import java.math.BigDecimal;
 
 @Data
+
+// RequestSaleItem
 public class RequestSaleItem {
 
     @NotNull(message = "Variant ID is required")

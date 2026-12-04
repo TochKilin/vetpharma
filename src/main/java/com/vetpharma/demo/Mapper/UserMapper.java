@@ -18,6 +18,7 @@ import java.util.stream.Collectors;
 
 @Component
 @RequiredArgsConstructor
+// UserMapper
 public class UserMapper {
 
     private final RoleMapper roleMapper;

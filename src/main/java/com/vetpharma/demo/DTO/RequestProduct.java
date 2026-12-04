@@ -5,6 +5,8 @@ import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 
 @Data
+
+// Request product
 public class RequestProduct {
     private Integer displayNo;
 

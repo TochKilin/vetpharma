@@ -8,6 +8,8 @@ import java.time.LocalDate;
 
 @Data
 @Builder
+
+// ResponseSaleItem
 public class ResponseSaleItem {
     private Long id;
     private Long variantId;

@@ -17,6 +17,8 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// StockBatch
 public class StockBatch {
 
     @Id

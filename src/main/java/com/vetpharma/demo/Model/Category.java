@@ -15,6 +15,7 @@ import java.time.OffsetDateTime;
 @AllArgsConstructor
 @Builder
 
+// Category
 public class Category {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

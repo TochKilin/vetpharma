@@ -6,6 +6,8 @@ import lombok.Data;
 import java.util.Set;
 
 @Data
+
+// RequestRole
 public class RequestRole {
     @NotBlank(message = "Role name is required")
     private String name;

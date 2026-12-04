@@ -17,6 +17,8 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// ProductVariant
 public class ProductVariant {
 
     @Id

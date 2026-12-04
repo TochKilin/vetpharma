@@ -95,7 +95,7 @@ public class UserService {
         userRepository.delete(user);
     }
 
-    // រកមើល Role ទាំងអស់តាម id បើមានមួយមិនឃើញ 404
+    // Find roles
     private Set<Role> findRoles(Set<Long> roleIds) {
         List<Role> roles = roleRepository.findAllById(roleIds);
         if (roles.size() != roleIds.size()) {

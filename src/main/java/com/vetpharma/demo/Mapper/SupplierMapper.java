@@ -6,6 +6,7 @@ import com.vetpharma.demo.Model.Supplier;
 import org.springframework.stereotype.Component;
 
 @Component
+// SupplierMapper
 public class SupplierMapper {
 
     public Supplier toEntity(RequestSupplier dto) {

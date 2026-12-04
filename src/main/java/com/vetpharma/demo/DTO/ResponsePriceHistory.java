@@ -8,6 +8,8 @@ import java.time.LocalDate;
 
 @Data
 @Builder
+
+// ResponsePriceHistory
 public class ResponsePriceHistory {
     private Long id;
     private Long variantId;

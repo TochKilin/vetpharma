@@ -11,6 +11,8 @@ import java.util.List;
 
 @Data
 @Builder
+
+// ResponseSale
 public class ResponseSale {
     private Long id;
     private String invoiceNumber;

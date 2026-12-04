@@ -12,6 +12,8 @@ import java.util.function.Function;
 
 @Data
 @Builder
+
+// Page response
 public class PageResponse<T> {
     private List<T> content;
     private int pageNumber;

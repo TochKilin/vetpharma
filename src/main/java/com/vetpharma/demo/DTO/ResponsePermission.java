@@ -8,6 +8,8 @@ import java.time.OffsetDateTime;
 
 @Data
 @Builder
+
+// ResponsePermission
 public class ResponsePermission {
     private Long id;
     private String name;

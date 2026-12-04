@@ -24,13 +24,14 @@ public class SaleController {
 
     private final SaleService saleService;
 
-    // លក់ទំនិញ (ដកស្តុកតាម FEFO ស្វ័យប្រវត្តិ)
+    // Create sales
     @PostMapping
     public ResponseEntity<ApiResponse<ResponseSale>> create(@Valid @RequestBody RequestSale request) {
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(ApiResponse.create(saleService.create(request), "Sale created successfully"));
     }
 
+    // Search salse
     @GetMapping
     public ResponseEntity<ApiResponse<PageResponse<ResponseSale>>> filter(
             @RequestParam(required = false) String keyword,
@@ -48,6 +49,7 @@ public class SaleController {
                 "Sales retrieved successfully"));
     }
 
+    // Get by id
     @GetMapping("/{id}")
     public ResponseEntity<ApiResponse<ResponseSale>> getById(@PathVariable Long id) {
         return ResponseEntity.ok(ApiResponse.success(saleService.getById(id), "Sale retrieved successfully"));

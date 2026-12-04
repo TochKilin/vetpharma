@@ -57,7 +57,7 @@ public class PurchaseOrderController {
         return ResponseEntity.ok(ApiResponse.success(purchaseOrderService.markOrdered(id), "Purchase order marked as ordered"));
     }
 
-    // ទទួលទំនិញ => បង្កើត Batch + ស្តុកចូល
+    // Get product and create Batch + stock in
     @PostMapping("/{id}/receive")
     public ResponseEntity<ApiResponse<ResponsePurchaseOrder>> receive(
             @PathVariable Long id,

@@ -14,6 +14,8 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// Permission
 public class Permission {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

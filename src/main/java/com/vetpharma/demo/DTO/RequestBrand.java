@@ -10,6 +10,8 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
+
+// Request response
 public class RequestBrand {
     @NotEmpty(message = "Name is required")
     private String name;

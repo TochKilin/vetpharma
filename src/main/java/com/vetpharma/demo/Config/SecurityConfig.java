@@ -27,6 +27,7 @@ import java.io.IOException;
 @RequiredArgsConstructor
 public class SecurityConfig {
 
+    // Service constructor
     private final JwtAuthFilter jwtAuthFilter;
     private final ObjectMapper objectMapper;
 

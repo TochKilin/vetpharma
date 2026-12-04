@@ -10,6 +10,8 @@ import lombok.Data;
 import java.math.BigDecimal;
 
 @Data
+
+// Request product variant
 public class RequestProductVariant {
 
     @NotNull(message = "Product ID is required")

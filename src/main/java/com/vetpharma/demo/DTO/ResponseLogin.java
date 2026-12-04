@@ -7,6 +7,8 @@ import java.util.List;
 
 @Data
 @Builder
+
+// ResponseLogin
 public class ResponseLogin {
     private String token;
     private String tokenType;

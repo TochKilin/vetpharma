@@ -16,6 +16,8 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
+
+// PriceHistory
 public class PriceHistory {
 
     @Id

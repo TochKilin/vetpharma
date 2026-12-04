@@ -6,6 +6,7 @@ import com.vetpharma.demo.Model.Category;
 import org.springframework.stereotype.Component;
 
 @Component
+// CategoryMapper
 public class CategoryMapper {
     public Category toEntity(RequestCategory dto) {
         return Category.builder()

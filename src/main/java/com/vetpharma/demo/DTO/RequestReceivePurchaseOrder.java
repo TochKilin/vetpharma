@@ -8,6 +8,8 @@ import java.time.LocalDate;
 import java.util.List;
 
 @Data
+
+// RequestReceivePurchaseOrder
 public class RequestReceivePurchaseOrder {
 
     private LocalDate receivedDate;

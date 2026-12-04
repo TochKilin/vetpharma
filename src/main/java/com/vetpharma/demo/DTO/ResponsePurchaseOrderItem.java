@@ -7,6 +7,8 @@ import java.math.BigDecimal;
 
 @Data
 @Builder
+
+// ResponsePurchaseOrderItem
 public class ResponsePurchaseOrderItem {
     private Long id;
     private Long variantId;

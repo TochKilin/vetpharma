@@ -9,6 +9,8 @@ import java.time.OffsetDateTime;
 
 @Data
 @Builder
+
+// ResponseStockMovement
 public class ResponseStockMovement {
     private Long id;
     private Long variantId;

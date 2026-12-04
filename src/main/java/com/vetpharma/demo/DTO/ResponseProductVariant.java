@@ -10,6 +10,8 @@ import java.time.OffsetDateTime;
 
 @Data
 @Builder
+
+// ResponseProductVariant
 public class ResponseProductVariant {
     private Long id;
     private Long productId;
